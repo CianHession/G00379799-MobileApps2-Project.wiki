@@ -1,6 +1,7 @@
-Welcome to my application!
+Welcome to my mobile application project!
 
 My application is a simple app to provide information about Ireland's provinces and it's counties.
+
 The first screen you are greeted with is a welcome page as seen below:
 
 ![](https://github.com/CianHession/G00379799-MobileApps2-Project/blob/main/Images/WelcomePage.png)
